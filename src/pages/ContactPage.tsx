@@ -87,7 +87,7 @@ export function ContactPage({ onShowToast }: ContactPageProps) {
           </h2>
         </div>
         <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-          If you verify a batch key on <span className="font-mono text-slate-800 dark:text-slate-200">gbstudypww.pages.dev</span>,
+          If you verify a batch key on the verification portal,
           you can paste your verified <span className="font-mono text-slate-800 dark:text-slate-200">anon_id</span> cookie here to sync DRM lecture playback across this session.
         </p>
 

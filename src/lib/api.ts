@@ -928,7 +928,7 @@ export async function resolvePdfLink(
   return '';
 }
 
-// StudyBeePlayerShield::v2 WebCrypto ECDH + HKDF + AES-GCM Stream Handshake (exact protocol used by gbstudypww.pages.dev/watch)
+// StudyBeePlayerShield::v2 WebCrypto ECDH + HKDF + AES-GCM Stream Handshake
 function toBase64Url(bytes: Uint8Array): string {
   let str = '';
   for (let i = 0; i < bytes.length; i++) str += String.fromCharCode(bytes[i]);

@@ -159,7 +159,7 @@ app.post('/api/session/anon-id', (req, res) => {
   res.json({ success: true, anonId });
 });
 
-// Core Study API routes proxied to gbstudypww.pages.dev
+// Core Study API routes proxied upstream
 app.get('/api/AllBatches', (req, res) => proxyJson(req, res, req.originalUrl));
 app.get('/api/searchBatch', (req, res) => proxyJson(req, res, req.originalUrl));
 app.get('/api/BatchInfo', (req, res) => proxyJson(req, res, req.originalUrl));
@@ -351,7 +351,7 @@ app.get('/api/nx/pdf', async (req, res) => {
   }
 });
 
-// Media & Key proxy (/api/pw-proxy/* -> gbstudypww.pages.dev/api/pw-proxy/*)
+// Media & Key proxy (/api/pw-proxy/*)
 app.use('/api/pw-proxy', async (req, res) => {
   try {
     const target = `${UPSTREAM_BASE}${req.originalUrl}`;
@@ -477,7 +477,7 @@ async function startServer() {
   }
 
   app.listen(PORT, '0.0.0.0', () => {
-    console.log(`GB STUDY server listening on http://localhost:${PORT}`);
+    console.log(`BATCHES4CHEAP server listening on http://localhost:${PORT}`);
   });
 }
 
